@@ -22,3 +22,5 @@ const tax = 0.05
 
 product1.displayProducts();
 console.log(`The total price with tax is ${product1.totalPrice(tax)}`);
+
+//there is i more to learn about classes
